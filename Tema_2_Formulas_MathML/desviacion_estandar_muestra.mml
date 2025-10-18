@@ -1,0 +1,5 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" role="math" aria-label="s igual raíz cuadrada de s al cuadrado">
+    <mi>s</mi>
+    <mo>=</mo>
+    <msqrt><msup><mi>s</mi><mn>2</mn></msup></msqrt>
+</math>

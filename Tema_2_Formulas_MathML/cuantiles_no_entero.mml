@@ -1,0 +1,5 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" role="math" aria-label="fórmula matemática: cuantiles_no_entero">
+    <msub><mi>q</mi><mi>p</mi></msub>
+    <mo>=</mo>
+    <msub><mi>x</mi><mrow><mo>⌊</mo><mi>p</mi><mo>·</mo><mi>N</mi><mo>⌋</mo><mo>+</mo><mn>1</mn></mrow></msub>
+</math>

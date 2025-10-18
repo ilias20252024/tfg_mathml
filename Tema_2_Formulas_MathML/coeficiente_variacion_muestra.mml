@@ -1,0 +1,5 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" role="math" aria-label="CV igual s dividido por X barra">
+    <mi>CV</mi>
+    <mo>=</mo>
+    <mfrac><mi>s</mi><mover><mi>X</mi><mo>¯</mo></mover></mfrac>
+</math>

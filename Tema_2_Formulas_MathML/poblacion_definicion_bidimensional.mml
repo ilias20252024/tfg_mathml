@@ -1,0 +1,25 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="fórmula matemática: poblacion_definicion_bidimensional">
+    <mtext>Población</mtext>
+    <mo>=</mo>
+    <mo>(</mo>
+    <mo>(</mo>
+    <msub><mi>x</mi><mn>1</mn></msub>
+    <mo>,</mo>
+    <msub><mi>y</mi><mn>1</mn></msub>
+    <mo>)</mo>
+    <mo>,</mo>
+    <mo>(</mo>
+    <msub><mi>x</mi><mn>2</mn></msub>
+    <mo>,</mo>
+    <msub><mi>y</mi><mn>2</mn></msub>
+    <mo>)</mo>
+    <mo>,</mo>
+    <mo>⋯</mo>
+    <mo>,</mo>
+    <mo>(</mo>
+    <msub><mi>x</mi><mi>N</mi></msub>
+    <mo>,</mo>
+    <msub><mi>y</mi><mi>N</mi></msub>
+    <mo>)</mo>
+    <mo>)</mo>
+</math>

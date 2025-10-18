@@ -1,0 +1,25 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" role="math" aria-label="s al cuadrado igual suma de i igual 1 a k de f subíndice i por paréntesis v subíndice i menos X barra paréntesis al cuadrado dividido por n menos 1">
+    <msup><mi>s</mi><mn>2</mn></msup>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <munderover>
+                <mo>∑</mo>
+                <mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow>
+                <mi>k</mi>
+            </munderover>
+            <msub><mi>f</mi><mi>i</mi></msub>
+            <msup>
+                <mrow>
+                    <mo>(</mo>
+                    <msub><mi>v</mi><mi>i</mi></msub>
+                    <mo>-</mo>
+                    <mover><mi>X</mi><mo>¯</mo></mover>
+                    <mo>)</mo>
+                </mrow>
+                <mn>2</mn>
+            </msup>
+        </mrow>
+        <mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow>
+    </mfrac>
+</math>

@@ -1,0 +1,25 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="fórmula matemática: muestra_definicion_bidimensional">
+    <mtext>Muestra</mtext>
+    <mo>=</mo>
+    <mo>(</mo>
+    <mo>(</mo>
+    <msub><mi>X</mi><mn>1</mn></msub>
+    <mo>,</mo>
+    <msub><mi>Y</mi><mn>1</mn></msub>
+    <mo>)</mo>
+    <mo>,</mo>
+    <mo>(</mo>
+    <msub><mi>X</mi><mn>2</mn></msub>
+    <mo>,</mo>
+    <msub><mi>Y</mi><mn>2</mn></msub>
+    <mo>)</mo>
+    <mo>,</mo>
+    <mo>⋯</mo>
+    <mo>,</mo>
+    <mo>(</mo>
+    <msub><mi>X</mi><mi>n</mi></msub>
+    <mo>,</mo>
+    <msub><mi>Y</mi><mi>n</mi></msub>
+    <mo>)</mo>
+    <mo>)</mo>
+</math>

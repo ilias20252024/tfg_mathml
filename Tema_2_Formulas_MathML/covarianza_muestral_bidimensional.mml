@@ -1,0 +1,24 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="s subíndice X Y igual suma de i igual 1 a n de paréntesis X subíndice i menos X barra paréntesis por paréntesis Y subíndice i menos Y barra paréntesis dividido por n menos 1">
+    <msub><mi>s</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <munderover>
+                <mo>∑</mo>
+                <mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow>
+                <mi>n</mi>
+            </munderover>
+            <mo>(</mo>
+            <msub><mi>X</mi><mi>i</mi></msub>
+            <mo>-</mo>
+            <mover><mi>X</mi><mo>¯</mo></mover>
+            <mo>)</mo>
+            <mo>(</mo>
+            <msub><mi>Y</mi><mi>i</mi></msub>
+            <mo>-</mo>
+            <mover><mi>Y</mi><mo>¯</mo></mover>
+            <mo>)</mo>
+        </mrow>
+        <mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow>
+    </mfrac>
+</math>

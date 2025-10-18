@@ -1,0 +1,23 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="r igual s subíndice X Y dividido por s subíndice X por s subíndice Y">
+    <mi>r</mi>
+    <mo>=</mo>
+    <mfrac>
+        <msub>
+            <mi>s</mi>
+            <mrow>
+                <mi>X</mi>
+                <mi>Y</mi>
+            </mrow>
+        </msub>
+        <mrow>
+            <msub>
+                <mi>s</mi>
+                <mi>X</mi>
+            </msub>
+            <msub>
+                <mi>s</mi>
+                <mi>Y</mi>
+            </msub>
+        </mrow>
+    </mfrac>
+</math>

@@ -1,0 +1,5 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="fórmula matemática: cuantil_marginal_agrupados_muestral">
+    <mtext>Siendo </mtext><mo>[</mo><msub><mi>a</mi><mi>i</mi></msub><mo>,</mo><msub><mi>b</mi><mi>i</mi></msub><mo>)</mo><mtext> el primero que cumple: </mtext><msub><mi>F</mi><mrow><mi>c</mi><mi>i</mi></mrow></msub><mo>≥</mo><msub><mi>p</mi><mi>x</mi></msub><mo>·</mo><mi>n</mi>
+    <msub><mover><mi>q</mi><mo>^</mo></mover><mrow><mi>p</mi><mi>x</mi></mrow></msub><mo>=</mo><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><mfrac><mrow><mo>(</mo><msub><mi>b</mi><mi>i</mi></msub><mo>-</mo><msub><mi>a</mi><mi>i</mi></msub><mo>)</mo><mo>·</mo><mo>(</mo><msub><mi>p</mi><mi>x</mi></msub><mo>·</mo><mi>n</mi><mo>-</mo><msub><mi>F</mi><mrow><mi>c</mi><mi>i</mi><mo>-</mo><mn>1</mn></mrow></msub><mo>)</mo></mrow><msub><mi>f</mi><mrow><mi>c</mi><mi>i</mi></mrow></msub></mfrac>
+    <mtext>Donde </mtext><msub><mi>F</mi><mrow><mi>c</mi><mi>i</mi></mrow></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>r</mi><mo>=</mo><mn>1</mn></mrow><mi>i</mi></munderover><msub><mi>f</mi><mrow><mi>c</mi><mi>r</mi></mrow></msub>
+</math>

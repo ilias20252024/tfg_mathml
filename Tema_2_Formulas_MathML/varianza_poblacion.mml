@@ -1,0 +1,34 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" role="math" aria-label="sigma al cuadrado igual suma de i igual 1 a N de paréntesis x subíndice i menos mu paréntesis al cuadrado dividido por N">
+    <msup>
+        <mi>σ</mi>
+        <mn>2</mn>
+    </msup>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <munderover>
+                <mo>∑</mo>
+                <mrow>
+                    <mi>i</mi>
+                    <mo>=</mo>
+                    <mn>1</mn>
+                </mrow>
+                <mi>N</mi>
+            </munderover>
+            <msup>
+                <mrow>
+                    <mo>(</mo>
+                    <msub>
+                        <mi>x</mi>
+                        <mi>i</mi>
+                    </msub>
+                    <mo>-</mo>
+                    <mi>μ</mi>
+                    <mo>)</mo>
+                </mrow>
+                <mn>2</mn>
+            </msup>
+        </mrow>
+        <mi>N</mi>
+    </mfrac>
+</math>

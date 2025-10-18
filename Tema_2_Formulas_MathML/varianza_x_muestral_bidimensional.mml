@@ -1,0 +1,24 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="fórmula matemática: varianza_x_muestral_bidimensional">
+    <msubsup><mi>s</mi><mi>X</mi><mn>2</mn></msubsup>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <munderover>
+                <mo>∑</mo>
+                <mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow>
+                <mi>n</mi>
+            </munderover>
+            <msup>
+                <mrow>
+                    <mo>(</mo>
+                    <msub><mi>X</mi><mi>i</mi></msub>
+                    <mo>-</mo>
+                    <mover><mi>X</mi><mo>¯</mo></mover>
+                    <mo>)</mo>
+                </mrow>
+                <mn>2</mn>
+            </msup>
+        </mrow>
+        <mrow><mi>n</mi><mo>-</mo><mn>1</mn></mrow>
+    </mfrac>
+</math>

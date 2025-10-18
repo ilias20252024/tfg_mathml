@@ -1,0 +1,24 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="fórmula matemática: varianza_y_poblacional_bidimensional">
+    <msubsup><mi>σ</mi><mi>y</mi><mn>2</mn></msubsup>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <munderover>
+                <mo>∑</mo>
+                <mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow>
+                <mi>N</mi>
+            </munderover>
+            <msup>
+                <mrow>
+                    <mo>(</mo>
+                    <msub><mi>y</mi><mi>i</mi></msub>
+                    <mo>-</mo>
+                    <msub><mi>μ</mi><mi>y</mi></msub>
+                    <mo>)</mo>
+                </mrow>
+                <mn>2</mn>
+            </msup>
+        </mrow>
+        <mi>N</mi>
+    </mfrac>
+</math>

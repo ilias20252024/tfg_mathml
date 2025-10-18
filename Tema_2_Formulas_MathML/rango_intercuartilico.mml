@@ -1,0 +1,7 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" role="math" aria-label="IQR igual Q3 menos Q1">
+    <mi>IQR</mi>
+    <mo>=</mo>
+    <msub><mi>Q</mi><mn>3</mn></msub>
+    <mo>-</mo>
+    <msub><mi>Q</mi><mn>1</mn></msub>
+</math>

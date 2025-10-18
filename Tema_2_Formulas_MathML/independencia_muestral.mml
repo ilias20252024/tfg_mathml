@@ -1,0 +1,33 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="f subíndice i coma j dividido por n igual h subíndice v i por h subíndice w j para todo i y j">
+    <mfrac>
+        <msub>
+            <mi>f</mi>
+            <mrow>
+                <mi>i</mi>
+                <mo>,</mo>
+                <mi>j</mi>
+            </mrow>
+        </msub>
+        <mi>n</mi>
+    </mfrac>
+    <mo>=</mo>
+    <msub>
+        <mi>h</mi>
+        <mrow>
+            <mi>v</mi>
+            <mi>i</mi>
+        </mrow>
+    </msub>
+    <mo>·</mo>
+    <msub>
+        <mi>h</mi>
+        <mrow>
+            <mi>w</mi>
+            <mi>j</mi>
+        </mrow>
+    </msub>
+    <mtext> para todo </mtext>
+    <mi>i</mi>
+    <mtext> y </mtext>
+    <mi>j</mi>
+</math>

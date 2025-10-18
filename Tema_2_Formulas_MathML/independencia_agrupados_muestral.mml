@@ -1,0 +1,4 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="fórmula matemática: independencia_agrupados_muestral">
+    <mfrac><msub><mi>f</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mi>n</mi></mfrac><mo>=</mo><msub><mi>h</mi><mrow><mi>c</mi><mi>i</mi></mrow></msub><mo>·</mo><msub><mi>h</mi><mrow><mi>w</mi><mi>j</mi></mrow></msub>
+    <mtext>para todo </mtext><mtext>i</mtext><mtext> y </mtext><mtext>j</mtext>
+</math>

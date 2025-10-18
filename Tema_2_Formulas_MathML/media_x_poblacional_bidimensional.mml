@@ -1,0 +1,15 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="fórmula matemática: media_x_poblacional_bidimensional">
+    <msub><mi>μ</mi><mi>x</mi></msub>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <munderover>
+                <mo>∑</mo>
+                <mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow>
+                <mi>N</mi>
+            </munderover>
+            <msub><mi>x</mi><mi>i</mi></msub>
+        </mrow>
+        <mi>N</mi>
+    </mfrac>
+</math>
