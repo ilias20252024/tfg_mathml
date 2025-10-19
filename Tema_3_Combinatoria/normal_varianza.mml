@@ -1,0 +1,11 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="varianza de normal igual sigma al cuadrado">
+    <mi>Var</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <msup>
+        <mi>σ</mi>
+        <mn>2</mn>
+    </msup>
+</math>

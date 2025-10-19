@@ -1,0 +1,21 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="varianza de binomial negativa igual k por 1 menos p dividido por p al cuadrado">
+    <mi>Var</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <mi>k</mi>
+            <mo>(</mo>
+            <mn>1</mn>
+            <mo>-</mo>
+            <mi>p</mi>
+            <mo>)</mo>
+        </mrow>
+        <msup>
+            <mi>p</mi>
+            <mn>2</mn>
+        </msup>
+    </mfrac>
+</math>

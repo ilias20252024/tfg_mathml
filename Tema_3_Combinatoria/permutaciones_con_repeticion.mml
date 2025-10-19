@@ -1,0 +1,16 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="P subíndice r de n coma k igual n elevado a k">
+    <msub>
+        <mi>P</mi>
+        <mi>r</mi>
+    </msub>
+    <mo>(</mo>
+    <mi>n</mi>
+    <mo>,</mo>
+    <mi>k</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <msup>
+        <mi>n</mi>
+        <mi>k</mi>
+    </msup>
+</math>

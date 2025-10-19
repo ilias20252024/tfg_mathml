@@ -1,0 +1,39 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de masa de probabilidad binomial negativa: coeficiente binomial de x menos 1 sobre k menos 1 por p elevado a k por 1 menos p elevado a x menos k">
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mo>(</mo>
+    <mfrac linethickness="0">
+        <mrow>
+            <mi>x</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+        </mrow>
+        <mrow>
+            <mi>k</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+        </mrow>
+    </mfrac>
+    <mo>)</mo>
+    <msup>
+        <mi>p</mi>
+        <mi>k</mi>
+    </msup>
+    <msup>
+        <mrow>
+            <mo>(</mo>
+            <mn>1</mn>
+            <mo>-</mo>
+            <mi>p</mi>
+            <mo>)</mo>
+        </mrow>
+        <mrow>
+            <mi>x</mi>
+            <mo>-</mo>
+            <mi>k</mi>
+        </mrow>
+    </msup>
+</math>

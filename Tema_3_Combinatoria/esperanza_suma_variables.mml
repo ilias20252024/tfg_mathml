@@ -1,0 +1,18 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="esperanza de X más Y igual esperanza de X más esperanza de Y">
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>+</mo>
+    <mi>Y</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>+</mo>
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>Y</mi>
+    <mo>)</mo>
+</math>

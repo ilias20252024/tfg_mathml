@@ -1,0 +1,35 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de densidad de probabilidad gamma: lambda elevado a alfa dividido por gamma de alfa por x elevado a alfa menos 1 por e elevado a menos lambda por x">
+    <mi>f</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <msup>
+            <mi>λ</mi>
+            <mi>α</mi>
+        </msup>
+        <mrow>
+            <mi>Γ</mi>
+            <mo>(</mo>
+            <mi>α</mi>
+            <mo>)</mo>
+        </mrow>
+    </mfrac>
+    <msup>
+        <mi>x</mi>
+        <mrow>
+            <mi>α</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+        </mrow>
+    </msup>
+    <msup>
+        <mi>e</mi>
+        <mrow>
+            <mo>-</mo>
+            <mi>λ</mi>
+            <mi>x</mi>
+        </mrow>
+    </msup>
+</math>

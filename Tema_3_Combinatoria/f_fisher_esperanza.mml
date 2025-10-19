@@ -1,0 +1,28 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="esperanza de F de Fisher igual nu2 dividido por nu2 menos 2 para nu2 mayor que 2">
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <msub>
+            <mi>ν</mi>
+            <mn>2</mn>
+        </msub>
+        <mrow>
+            <msub>
+                <mi>ν</mi>
+                <mn>2</mn>
+            </msub>
+            <mo>-</mo>
+            <mn>2</mn>
+        </mrow>
+    </mfrac>
+    <mtext> para </mtext>
+    <msub>
+        <mi>ν</mi>
+        <mn>2</mn>
+    </msub>
+    <mo>></mo>
+    <mn>2</mn>
+</math>

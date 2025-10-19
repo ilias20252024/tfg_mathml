@@ -1,0 +1,26 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de masa de probabilidad de Poisson: e elevado a menos lambda por lambda elevado a x dividido por x factorial">
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <msup>
+                <mi>e</mi>
+                <mrow>
+                    <mo>-</mo>
+                    <mi>λ</mi>
+                </mrow>
+            </msup>
+            <msup>
+                <mi>λ</mi>
+                <mi>x</mi>
+            </msup>
+        </mrow>
+        <mrow>
+            <mi>x</mi>
+            <mo>!</mo>
+        </mrow>
+    </mfrac>
+</math>

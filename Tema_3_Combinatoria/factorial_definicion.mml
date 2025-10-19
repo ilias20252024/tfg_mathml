@@ -1,0 +1,22 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="n factorial igual factorial del número entero n igual 1 por 2 por 3 por 4 hasta n siendo 0 factorial igual 1">
+    <mi>n</mi>
+    <mo>!</mo>
+    <mo>=</mo>
+    <mtext>factorial del número entero </mtext>
+    <mi>n</mi>
+    <mo>=</mo>
+    <mn>1</mn>
+    <mo>·</mo>
+    <mn>2</mn>
+    <mo>·</mo>
+    <mn>3</mn>
+    <mo>·</mo>
+    <mn>4</mn>
+    <mo>⋯</mo>
+    <mi>n</mi>
+    <mtext>, siendo </mtext>
+    <mn>0</mn>
+    <mo>!</mo>
+    <mo>=</mo>
+    <mn>1</mn>
+</math>

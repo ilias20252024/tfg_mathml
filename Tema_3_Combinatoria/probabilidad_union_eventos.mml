@@ -1,0 +1,18 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="probabilidad de X más Y igual probabilidad de X más probabilidad de Y">
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>+</mo>
+    <mi>Y</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>+</mo>
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>Y</mi>
+    <mo>)</mo>
+</math>

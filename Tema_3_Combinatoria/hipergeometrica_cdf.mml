@@ -1,0 +1,54 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de distribución acumulada hipergeométrica: suma de i igual 0 a x de coeficiente binomial de N p sobre i por coeficiente binomial de N por 1 menos p sobre n menos i dividido por coeficiente binomial de N sobre n">
+    <mi>F</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <munderover>
+        <mo>∑</mo>
+        <mrow>
+            <mi>i</mi>
+            <mo>=</mo>
+            <mn>0</mn>
+        </mrow>
+        <mi>x</mi>
+    </munderover>
+    <mfrac>
+        <mrow>
+            <mo>(</mo>
+            <mfrac linethickness="0">
+                <mrow>
+                    <mi>N</mi>
+                    <mi>p</mi>
+                </mrow>
+                <mi>i</mi>
+            </mfrac>
+            <mo>)</mo>
+            <mo>(</mo>
+            <mfrac linethickness="0">
+                <mrow>
+                    <mi>N</mi>
+                    <mo>(</mo>
+                    <mn>1</mn>
+                    <mo>-</mo>
+                    <mi>p</mi>
+                    <mo>)</mo>
+                </mrow>
+                <mrow>
+                    <mi>n</mi>
+                    <mo>-</mo>
+                    <mi>i</mi>
+                </mrow>
+            </mfrac>
+            <mo>)</mo>
+        </mrow>
+        <mrow>
+            <mo>(</mo>
+            <mfrac linethickness="0">
+                <mi>N</mi>
+                <mi>n</mi>
+            </mfrac>
+            <mo>)</mo>
+        </mrow>
+    </mfrac>
+</math>

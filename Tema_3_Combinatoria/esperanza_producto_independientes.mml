@@ -1,0 +1,23 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="esperanza de X por Y igual esperanza de X por esperanza de Y si X e Y son independientes">
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>·</mo>
+    <mi>Y</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>·</mo>
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>Y</mi>
+    <mo>)</mo>
+    <mtext> si </mtext>
+    <mi>X</mi>
+    <mtext> e </mtext>
+    <mi>Y</mi>
+    <mtext> son independientes</mtext>
+</math>

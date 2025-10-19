@@ -1,0 +1,27 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="esperanza de Y igual esperanza de función g de X igual suma de x de g de x por probabilidad de x">
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>Y</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mi>E</mi>
+    <mo>{</mo>
+    <mi>g</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>}</mo>
+    <mo>=</mo>
+    <munder>
+        <mo>∑</mo>
+        <mi>x</mi>
+    </munder>
+    <mi>g</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+</math>

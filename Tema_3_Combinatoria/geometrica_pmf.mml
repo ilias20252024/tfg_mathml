@@ -1,0 +1,22 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de masa de probabilidad geométrica: p por 1 menos p elevado a x menos 1">
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mi>p</mi>
+    <msup>
+        <mrow>
+            <mo>(</mo>
+            <mn>1</mn>
+            <mo>-</mo>
+            <mi>p</mi>
+            <mo>)</mo>
+        </mrow>
+        <mrow>
+            <mi>x</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+        </mrow>
+    </msup>
+</math>

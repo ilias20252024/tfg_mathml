@@ -1,0 +1,33 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="P de A igual suma de j igual 1 a k de P de A dado B subíndice j por P de B subíndice j">
+    <mi>P</mi>
+    <mo>{</mo>
+    <mi>A</mi>
+    <mo>}</mo>
+    <mo>=</mo>
+    <munderover>
+        <mo>∑</mo>
+        <mrow>
+            <mi>j</mi>
+            <mo>=</mo>
+            <mn>1</mn>
+        </mrow>
+        <mi>k</mi>
+    </munderover>
+    <mi>P</mi>
+    <mo>{</mo>
+    <mi>A</mi>
+    <mo>|</mo>
+    <msub>
+        <mi>B</mi>
+        <mi>j</mi>
+    </msub>
+    <mo>}</mo>
+    <mo>·</mo>
+    <mi>P</mi>
+    <mo>{</mo>
+    <msub>
+        <mi>B</mi>
+        <mi>j</mi>
+    </msub>
+    <mo>}</mo>
+</math>

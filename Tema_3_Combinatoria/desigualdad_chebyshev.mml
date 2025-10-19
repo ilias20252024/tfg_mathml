@@ -1,0 +1,24 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="probabilidad de valor absoluto de X menos mu mayor que epsilon menor o igual que sigma dividido por epsilon al cuadrado">
+    <mi>P</mi>
+    <mo>{</mo>
+    <mo>|</mo>
+    <mi>X</mi>
+    <mo>-</mo>
+    <mi>μ</mi>
+    <mo>|</mo>
+    <mo>></mo>
+    <mi>ε</mi>
+    <mo>}</mo>
+    <mo>≤</mo>
+    <msup>
+        <mrow>
+            <mo>(</mo>
+            <mfrac>
+                <mi>σ</mi>
+                <mi>ε</mi>
+            </mfrac>
+            <mo>)</mo>
+        </mrow>
+        <mn>2</mn>
+    </msup>
+</math>

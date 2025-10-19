@@ -1,0 +1,36 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="probabilidad marginal de Y igual probabilidad de Y igual y igual suma de x de probabilidad conjunta de X coma Y en x coma y">
+    <msub>
+        <mi>P</mi>
+        <mi>Y</mi>
+    </msub>
+    <mo>(</mo>
+    <mi>y</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mi>P</mi>
+    <mo>{</mo>
+    <mi>Y</mi>
+    <mo>=</mo>
+    <mi>y</mi>
+    <mo>}</mo>
+    <mo>=</mo>
+    <munder>
+        <mo>∑</mo>
+        <mi>x</mi>
+    </munder>
+    <msub>
+        <mi>P</mi>
+        <mrow>
+            <mo>(</mo>
+            <mi>X</mi>
+            <mo>,</mo>
+            <mi>Y</mi>
+            <mo>)</mo>
+        </mrow>
+    </msub>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>,</mo>
+    <mi>y</mi>
+    <mo>)</mo>
+</math>

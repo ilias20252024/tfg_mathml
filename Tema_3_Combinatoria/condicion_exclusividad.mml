@@ -1,0 +1,21 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="Si P de B subíndice i intersección B subíndice j igual 0 para cualquier i diferente de j">
+    <mtext>Si </mtext>
+    <mi>P</mi>
+    <mo>{</mo>
+    <msub>
+        <mi>B</mi>
+        <mi>i</mi>
+    </msub>
+    <mo>∩</mo>
+    <msub>
+        <mi>B</mi>
+        <mi>j</mi>
+    </msub>
+    <mo>}</mo>
+    <mo>=</mo>
+    <mn>0</mn>
+    <mtext> para cualquier </mtext>
+    <mi>i</mi>
+    <mo>≠</mo>
+    <mi>j</mi>
+</math>

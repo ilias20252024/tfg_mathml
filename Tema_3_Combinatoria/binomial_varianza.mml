@@ -1,0 +1,14 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="varianza de binomial igual n por p por 1 menos p">
+    <mi>Var</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mi>n</mi>
+    <mi>p</mi>
+    <mo>(</mo>
+    <mn>1</mn>
+    <mo>-</mo>
+    <mi>p</mi>
+    <mo>)</mo>
+</math>

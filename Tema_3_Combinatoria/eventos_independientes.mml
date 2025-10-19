@@ -1,0 +1,23 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="P de A intersección B igual P de A por P de B si A y B son independientes">
+    <mi>P</mi>
+    <mo>{</mo>
+    <mi>A</mi>
+    <mo>∩</mo>
+    <mi>B</mi>
+    <mo>}</mo>
+    <mo>=</mo>
+    <mi>P</mi>
+    <mo>{</mo>
+    <mi>A</mi>
+    <mo>}</mo>
+    <mo>·</mo>
+    <mi>P</mi>
+    <mo>{</mo>
+    <mi>B</mi>
+    <mo>}</mo>
+    <mtext> si </mtext>
+    <mi>A</mi>
+    <mtext> y </mtext>
+    <mi>B</mi>
+    <mtext> son independientes</mtext>
+</math>

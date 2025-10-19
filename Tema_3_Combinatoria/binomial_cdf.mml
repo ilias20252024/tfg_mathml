@@ -1,0 +1,40 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de distribución acumulada binomial: suma de i igual 0 a x de coeficiente binomial de n sobre i por p elevado a i por 1 menos p elevado a n menos i">
+    <mi>F</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <munderover>
+        <mo>∑</mo>
+        <mrow>
+            <mi>i</mi>
+            <mo>=</mo>
+            <mn>0</mn>
+        </mrow>
+        <mi>x</mi>
+    </munderover>
+    <mo>(</mo>
+    <mfrac linethickness="0">
+        <mi>n</mi>
+        <mi>i</mi>
+    </mfrac>
+    <mo>)</mo>
+    <msup>
+        <mi>p</mi>
+        <mi>i</mi>
+    </msup>
+    <msup>
+        <mrow>
+            <mo>(</mo>
+            <mn>1</mn>
+            <mo>-</mo>
+            <mi>p</mi>
+            <mo>)</mo>
+        </mrow>
+        <mrow>
+            <mi>n</mi>
+            <mo>-</mo>
+            <mi>i</mi>
+        </mrow>
+    </msup>
+</math>

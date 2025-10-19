@@ -1,0 +1,11 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="esperanza de geométrica igual 1 dividido por p">
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <mn>1</mn>
+        <mi>p</mi>
+    </mfrac>
+</math>

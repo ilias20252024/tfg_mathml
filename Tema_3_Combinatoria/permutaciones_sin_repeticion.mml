@@ -1,0 +1,23 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="P de n coma k igual n factorial dividido por paréntesis n menos k paréntesis factorial">
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>n</mi>
+    <mo>,</mo>
+    <mi>k</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <mi>n</mi>
+            <mo>!</mo>
+        </mrow>
+        <mrow>
+            <mo>(</mo>
+            <mi>n</mi>
+            <mo>-</mo>
+            <mi>k</mi>
+            <mo>)</mo>
+            <mo>!</mo>
+        </mrow>
+    </mfrac>
+</math>

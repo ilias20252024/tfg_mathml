@@ -1,0 +1,16 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="P de A barra igual 1 menos P de A">
+    <mi>P</mi>
+    <mo>{</mo>
+    <mover>
+        <mi>A</mi>
+        <mo>¯</mo>
+    </mover>
+    <mo>}</mo>
+    <mo>=</mo>
+    <mn>1</mn>
+    <mo>−</mo>
+    <mi>P</mi>
+    <mo>{</mo>
+    <mi>A</mi>
+    <mo>}</mo>
+</math>

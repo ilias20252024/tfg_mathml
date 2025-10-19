@@ -1,0 +1,15 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="varianza de t de Student igual nu dividido por nu menos 2">
+    <mi>Var</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <mi>ν</mi>
+        <mrow>
+            <mi>ν</mi>
+            <mo>-</mo>
+            <mn>2</mn>
+        </mrow>
+    </mfrac>
+</math>

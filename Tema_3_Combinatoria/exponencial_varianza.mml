@@ -1,0 +1,14 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="varianza de exponencial igual 1 dividido por lambda al cuadrado">
+    <mi>Var</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <mn>1</mn>
+        <msup>
+            <mi>λ</mi>
+            <mn>2</mn>
+        </msup>
+    </mfrac>
+</math>

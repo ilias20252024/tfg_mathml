@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinatoria - Fórmulas Matemáticas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            border: 2px solid #333;
+        }
+        
+        th, td {
+            border: 1px solid #333;
+            padding: 12px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        
+        th {
+            background-color: #e0e0e0;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        
+        .operacion-col {
+            width: 30%;
+            background-color: #f0f0f0;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        
+        .repeticion-col {
+            width: 20%;
+            font-size: 16px;
+        }
+        
+        .formula-col {
+            width: 50%;
+            font-size: 20px;
+        }
+        
+        .formula {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 40px;
+        }
+        
+        .factorial-note {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #333;
+            font-size: 18px;
+        }
+        
+        .factorial-note .formula {
+            justify-content: flex-start;
+            min-height: auto;
+        }
+        
+        .loading {
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Estilo para fórmulas en secciones de probabilidades y variables aleatorias */
+        .formula math {
+            font-size: 20px;
+        }
+    </style>
+    <script>
+        // Función para cargar archivos .mml dinámicamente (como import en Python)
+        async function loadMathML(filePath, containerId) {
+            try {
+                const response = await fetch(filePath);
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                const mathMLContent = await response.text();
+                document.getElementById(containerId).innerHTML = mathMLContent;
+            } catch (error) {
+                console.error(`Error cargando ${filePath}:`, error);
+                // Fallback si no se puede cargar el archivo
+                document.getElementById(containerId).innerHTML = 
+                    '<math xmlns="http://www.w3.org/1998/Math/MathML"><mtext>Error cargando fórmula</mtext></math>';
+            }
+        }
+
+        // Cargar todas las fórmulas cuando se carga la página (como imports en Python)
+        window.addEventListener('DOMContentLoaded', function() {
+            console.log('Cargando fórmulas desde archivos .mml...');
+            
+            // Cargar fórmulas de combinatoria
+            loadMathML('permutaciones_con_repeticion.mml', 'formula1');
+            loadMathML('permutaciones_sin_repeticion.mml', 'formula2');
+            loadMathML('combinaciones_con_repeticion.mml', 'formula3');
+            loadMathML('combinaciones_sin_repeticion.mml', 'formula4');
+            loadMathML('factorial_definicion.mml', 'formula5');
+            
+            // Cargar fórmulas de probabilidades
+            loadMathML('eventos_independientes.mml', 'prob1');
+            loadMathML('union_eventos.mml', 'prob2');
+            loadMathML('complemento_evento.mml', 'prob3');
+            loadMathML('diferencia_eventos.mml', 'prob4');
+            loadMathML('probabilidad_condicionada.mml', 'prob5');
+            loadMathML('teorema_bayes.mml', 'prob6');
+            loadMathML('ley_probabilidad_total.mml', 'prob7');
+            loadMathML('condicion_exclusividad.mml', 'prob8');
+            loadMathML('condicion_exhaustividad.mml', 'prob9');
+            
+            // Cargar fórmulas de variables aleatorias
+            loadMathML('esperanza_matematica_basica.mml', 'var1');
+            loadMathML('esperanza_funcion_variable.mml', 'var2');
+            loadMathML('varianza_completa.mml', 'var3');
+            loadMathML('desigualdad_chebyshev.mml', 'var4');
+            loadMathML('probabilidad_union_eventos.mml', 'var5');
+            loadMathML('probabilidad_conjunta_definicion.mml', 'var6');
+            loadMathML('probabilidad_marginal_x.mml', 'var7');
+            loadMathML('probabilidad_marginal_y.mml', 'var8');
+            loadMathML('independencia_variables_discretas.mml', 'var9');
+            loadMathML('esperanza_funcion_dos_variables.mml', 'var10');
+            loadMathML('esperanza_suma_variables.mml', 'var11');
+            loadMathML('esperanza_producto_independientes.mml', 'var12');
+            
+            // Cargar fórmulas de distribuciones discretas
+            loadMathML('bernoulli_pmf.mml', 'dist1');
+            loadMathML('bernoulli_cdf.mml', 'dist2');
+            loadMathML('bernoulli_esperanza.mml', 'dist3');
+            loadMathML('bernoulli_varianza.mml', 'dist4');
+            loadMathML('binomial_pmf.mml', 'dist5');
+            loadMathML('binomial_cdf.mml', 'dist6');
+            loadMathML('binomial_esperanza.mml', 'dist7');
+            loadMathML('binomial_varianza.mml', 'dist8');
+            loadMathML('geometrica_pmf.mml', 'dist9');
+            loadMathML('geometrica_cdf.mml', 'dist10');
+            loadMathML('geometrica_esperanza.mml', 'dist11');
+            loadMathML('geometrica_varianza.mml', 'dist12');
+            loadMathML('binomial_negativa_pmf.mml', 'dist13');
+            loadMathML('binomial_negativa_cdf.mml', 'dist14');
+            loadMathML('binomial_negativa_esperanza.mml', 'dist15');
+            loadMathML('binomial_negativa_varianza.mml', 'dist16');
+            loadMathML('poisson_pmf.mml', 'dist17');
+            loadMathML('poisson_cdf.mml', 'dist18');
+            loadMathML('poisson_esperanza.mml', 'dist19');
+            loadMathML('poisson_varianza.mml', 'dist20');
+            
+            // Cargar fórmulas de distribución hipergeométrica
+            loadMathML('hipergeometrica_pmf.mml', 'hiper1');
+            loadMathML('hipergeometrica_cdf.mml', 'hiper2');
+            loadMathML('hipergeometrica_esperanza.mml', 'hiper3');
+            loadMathML('hipergeometrica_varianza.mml', 'hiper4');
+            
+            // Cargar fórmulas de distribuciones continuas
+            loadMathML('uniforme_pdf.mml', 'cont1');
+            loadMathML('uniforme_cdf.mml', 'cont2');
+            loadMathML('uniforme_esperanza.mml', 'cont3');
+            loadMathML('uniforme_varianza.mml', 'cont4');
+            loadMathML('exponencial_pdf.mml', 'cont5');
+            loadMathML('exponencial_cdf.mml', 'cont6');
+            loadMathML('exponencial_esperanza.mml', 'cont7');
+            loadMathML('exponencial_varianza.mml', 'cont8');
+            loadMathML('gamma_pdf.mml', 'cont9');
+            loadMathML('gamma_cdf.mml', 'cont10');
+            loadMathML('gamma_esperanza.mml', 'cont11');
+            loadMathML('gamma_varianza.mml', 'cont12');
+            loadMathML('normal_pdf.mml', 'cont13');
+            loadMathML('normal_cdf.mml', 'cont14');
+            loadMathML('normal_esperanza.mml', 'cont15');
+            loadMathML('normal_varianza.mml', 'cont16');
+            loadMathML('normal_estandar_pdf.mml', 'cont17');
+            loadMathML('normal_estandar_cdf.mml', 'cont18');
+            loadMathML('normal_estandar_esperanza.mml', 'cont19');
+            loadMathML('normal_estandar_varianza.mml', 'cont20');
+            
+            // Cargar fórmulas de distribuciones T, Chi-cuadrado y F
+            loadMathML('t_student_pdf.mml', 'estad1');
+            loadMathML('t_student_cdf.mml', 'estad2');
+            loadMathML('t_student_esperanza.mml', 'estad3');
+            loadMathML('t_student_varianza.mml', 'estad4');
+            loadMathML('chi_cuadrado_pdf.mml', 'estad5');
+            loadMathML('chi_cuadrado_cdf.mml', 'estad6');
+            loadMathML('chi_cuadrado_esperanza.mml', 'estad7');
+            loadMathML('chi_cuadrado_varianza.mml', 'estad8');
+            loadMathML('f_fisher_pdf.mml', 'estad9');
+            loadMathML('f_fisher_cdf.mml', 'estad10');
+            loadMathML('f_fisher_esperanza.mml', 'estad11');
+            loadMathML('f_fisher_varianza.mml', 'estad12');
+            
+            console.log('Fórmulas cargadas exitosamente');
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>COMBINATORIA</h1>
+        
+        <table>
+            <tr>
+                <th class="operacion-col">Operación</th>
+                <th class="repeticion-col">Se pueden repetir los elementos</th>
+                <th class="formula-col">Fórmula</th>
+            </tr>
+            
+            <tr>
+                <td class="operacion-col" rowspan="2">PERMUTACIONES o VARIACIONES</td>
+                <td class="repeticion-col">Si</td>
+                <td class="formula-col">
+                    <div class="formula" id="formula1">
+                        <span class="loading">Cargando fórmula...</span>
+                    </div>
+                </td>
+            </tr>
+            
+            <tr>
+                <td class="repeticion-col">No</td>
+                <td class="formula-col">
+                    <div class="formula" id="formula2">
+                        <span class="loading">Cargando fórmula...</span>
+                    </div>
+                </td>
+            </tr>
+            
+            <tr>
+                <td class="operacion-col" rowspan="2">COMBINACIONES</td>
+                <td class="repeticion-col">Si</td>
+                <td class="formula-col">
+                    <div class="formula" id="formula3">
+                        <span class="loading">Cargando fórmula...</span>
+                    </div>
+                </td>
+            </tr>
+            
+            <tr>
+                <td class="repeticion-col">No</td>
+                <td class="formula-col">
+                    <div class="formula" id="formula4">
+                        <span class="loading">Cargando fórmula...</span>
+                    </div>
+                </td>
+            </tr>
+        </table>
+        
+        <div class="factorial-note">
+            <strong>Definición de factorial:</strong>
+            <div class="formula" id="formula5">
+                <span class="loading">Cargando definición...</span>
+            </div>
+        </div>
+        
+        <h1 style="margin-top: 50px;">PROBABILIDADES</h1>
+        
+        <div style="margin: 20px 0;">
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Eventos independientes:</strong>
+                <div class="formula" id="prob1">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Unión de eventos:</strong>
+                <div class="formula" id="prob2">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Complemento de un evento:</strong>
+                <div class="formula" id="prob3">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Diferencia de eventos:</strong>
+                <div class="formula" id="prob4">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Probabilidad condicionada:</strong>
+                <div class="formula" id="prob5">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Teorema de Bayes:</strong>
+                <div class="formula" id="prob6">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Ley de probabilidad total:</strong>
+                <div class="formula" id="prob7">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Condición de exclusividad mutua:</strong>
+                <div class="formula" id="prob8">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Condición de exhaustividad:</strong>
+                <div class="formula" id="prob9">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+        </div>
+        
+        <h1 style="margin-top: 50px;">VARIABLES ALEATORIAS</h1>
+        
+        <div style="margin: 20px 0;">
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Esperanza matemática:</strong>
+                <div class="formula" id="var1">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Esperanza de una función de variable aleatoria:</strong>
+                <div class="formula" id="var2">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Varianza:</strong>
+                <div class="formula" id="var3">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Desigualdad de Chebyshev:</strong>
+                <div class="formula" id="var4">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Probabilidad de unión de eventos:</strong>
+                <div class="formula" id="var5">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Función de probabilidad conjunta:</strong>
+                <div class="formula" id="var6">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Probabilidad marginal de X:</strong>
+                <div class="formula" id="var7">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Probabilidad marginal de Y:</strong>
+                <div class="formula" id="var8">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Independencia de variables discretas:</strong>
+                <div class="formula" id="var9">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Esperanza de función de dos variables:</strong>
+                <div class="formula" id="var10">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Esperanza de la suma de variables:</strong>
+                <div class="formula" id="var11">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Esperanza del producto (variables independientes):</strong>
+                <div class="formula" id="var12">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+        </div>
+        
+        <h1 style="margin-top: 50px;">DISTRIBUCIONES DE PROBABILIDAD DISCRETAS</h1>
+        
+        <div style="margin: 20px 0;">
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Bernoulli(p) - Función de masa de probabilidad:</strong>
+                <div class="formula" id="dist1">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Bernoulli(p) - Función de distribución acumulada:</strong>
+                <div class="formula" id="dist2">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Bernoulli(p) - Esperanza:</strong>
+                <div class="formula" id="dist3">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Bernoulli(p) - Varianza:</strong>
+                <div class="formula" id="dist4">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Binomial(n,p) - Función de masa de probabilidad:</strong>
+                <div class="formula" id="dist5">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Binomial(n,p) - Función de distribución acumulada:</strong>
+                <div class="formula" id="dist6">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Binomial(n,p) - Esperanza:</strong>
+                <div class="formula" id="dist7">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Binomial(n,p) - Varianza:</strong>
+                <div class="formula" id="dist8">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Geométrica(p) - Función de masa de probabilidad:</strong>
+                <div class="formula" id="dist9">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Geométrica(p) - Función de distribución acumulada:</strong>
+                <div class="formula" id="dist10">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Geométrica(p) - Esperanza:</strong>
+                <div class="formula" id="dist11">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Geométrica(p) - Varianza:</strong>
+                <div class="formula" id="dist12">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Binomial Negativa(k,p) - Función de masa de probabilidad:</strong>
+                <div class="formula" id="dist13">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Binomial Negativa(k,p) - Función de distribución acumulada:</strong>
+                <div class="formula" id="dist14">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Binomial Negativa(k,p) - Esperanza:</strong>
+                <div class="formula" id="dist15">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Binomial Negativa(k,p) - Varianza:</strong>
+                <div class="formula" id="dist16">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Poisson(λ) - Función de masa de probabilidad:</strong>
+                <div class="formula" id="dist17">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Poisson(λ) - Función de distribución acumulada:</strong>
+                <div class="formula" id="dist18">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Poisson(λ) - Esperanza:</strong>
+                <div class="formula" id="dist19">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Poisson(λ) - Varianza:</strong>
+                <div class="formula" id="dist20">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+        </div>
+        
+        <h1 style="margin-top: 50px;">DISTRIBUCIÓN HIPERGEOMÉTRICA</h1>
+        
+        <div style="margin: 20px 0;">
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: H(N, n, p) - Función de masa de probabilidad:</strong>
+                <div class="formula" id="hiper1">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: H(N, n, p) - Función de distribución acumulada:</strong>
+                <div class="formula" id="hiper2">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: H(N, n, p) - Esperanza:</strong>
+                <div class="formula" id="hiper3">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: H(N, n, p) - Varianza:</strong>
+                <div class="formula" id="hiper4">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+        </div>
+        
+        <h1 style="margin-top: 50px;">DISTRIBUCIONES DE PROBABILIDAD CONTINUAS</h1>
+        
+        <div style="margin: 20px 0;">
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Uniform(a, b) - Función de densidad de probabilidad:</strong>
+                <div class="formula" id="cont1">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Uniform(a, b) - Función de distribución acumulada:</strong>
+                <div class="formula" id="cont2">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Uniform(a, b) - Esperanza:</strong>
+                <div class="formula" id="cont3">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Uniform(a, b) - Varianza:</strong>
+                <div class="formula" id="cont4">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Exponential(λ) - Función de densidad de probabilidad:</strong>
+                <div class="formula" id="cont5">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Exponential(λ) - Función de distribución acumulada:</strong>
+                <div class="formula" id="cont6">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Exponential(λ) - Esperanza:</strong>
+                <div class="formula" id="cont7">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Exponential(λ) - Varianza:</strong>
+                <div class="formula" id="cont8">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Gamma(α, λ) - Función de densidad de probabilidad:</strong>
+                <div class="formula" id="cont9">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Gamma(α, λ) - Función de distribución acumulada:</strong>
+                <div class="formula" id="cont10">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Gamma(α, λ) - Esperanza:</strong>
+                <div class="formula" id="cont11">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Gamma(α, λ) - Varianza:</strong>
+                <div class="formula" id="cont12">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Normal(μ, σ) - Función de densidad de probabilidad:</strong>
+                <div class="formula" id="cont13">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Normal(μ, σ) - Función de distribución acumulada:</strong>
+                <div class="formula" id="cont14">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Normal(μ, σ) - Esperanza:</strong>
+                <div class="formula" id="cont15">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: Normal(μ, σ) - Varianza:</strong>
+                <div class="formula" id="cont16">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Z: Normal(0,1) - Función de densidad de probabilidad:</strong>
+                <div class="formula" id="cont17">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Z: Normal(0,1) - Función de distribución acumulada:</strong>
+                <div class="formula" id="cont18">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Z: Normal(0,1) - Esperanza:</strong>
+                <div class="formula" id="cont19">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>Z: Normal(0,1) - Varianza:</strong>
+                <div class="formula" id="cont20">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+        </div>
+        
+        <h1 style="margin-top: 50px;">DISTRIBUCIONES T, CHI-CUADRADO Y F</h1>
+        
+        <div style="margin: 20px 0;">
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: T(ν) - Función de densidad de probabilidad:</strong>
+                <div class="formula" id="estad1">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: T(ν) - Función de distribución acumulada:</strong>
+                <div class="formula" id="estad2">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: T(ν) - Esperanza:</strong>
+                <div class="formula" id="estad3">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: T(ν) - Varianza:</strong>
+                <div class="formula" id="estad4">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: χ²(ν) - Función de densidad de probabilidad:</strong>
+                <div class="formula" id="estad5">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: χ²(ν) - Función de distribución acumulada:</strong>
+                <div class="formula" id="estad6">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: χ²(ν) - Esperanza:</strong>
+                <div class="formula" id="estad7">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: χ²(ν) - Varianza:</strong>
+                <div class="formula" id="estad8">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: F(ν₁, ν₂) - Función de densidad de probabilidad:</strong>
+                <div class="formula" id="estad9">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: F(ν₁, ν₂) - Función de distribución acumulada:</strong>
+                <div class="formula" id="estad10">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: F(ν₁, ν₂) - Esperanza:</strong>
+                <div class="formula" id="estad11">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+            
+            <div style="margin: 15px 0; padding: 10px; border-left: 4px solid #333; background-color: #f9f9f9;">
+                <strong>X: F(ν₁, ν₂) - Varianza:</strong>
+                <div class="formula" id="estad12">
+                    <span class="loading">Cargando fórmula...</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

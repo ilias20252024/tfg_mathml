@@ -1,0 +1,18 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="mu igual esperanza de X igual suma de x de x por probabilidad de x">
+    <mi>μ</mi>
+    <mo>=</mo>
+    <mi>E</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <munder>
+        <mo>∑</mo>
+        <mi>x</mi>
+    </munder>
+    <mi>x</mi>
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+</math>

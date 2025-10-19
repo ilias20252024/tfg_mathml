@@ -1,0 +1,37 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de distribución acumulada normal estándar: Phi de z igual integral de menos infinito a z de 1 dividido por raíz cuadrada de 2 pi por e elevado a menos x al cuadrado dividido por 2 dx">
+    <mi>Φ</mi>
+    <mo>(</mo>
+    <mi>z</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <msubsup>
+        <mo>∫</mo>
+        <mrow>
+            <mo>-</mo>
+            <mi>∞</mi>
+        </mrow>
+        <mi>z</mi>
+    </msubsup>
+    <mfrac>
+        <mn>1</mn>
+        <msqrt>
+            <mn>2</mn>
+            <mi>π</mi>
+        </msqrt>
+    </mfrac>
+    <msup>
+        <mi>e</mi>
+        <mrow>
+            <mo>-</mo>
+            <mfrac>
+                <msup>
+                    <mi>x</mi>
+                    <mn>2</mn>
+                </msup>
+                <mn>2</mn>
+            </mfrac>
+        </mrow>
+    </msup>
+    <mi>d</mi>
+    <mi>x</mi>
+</math>

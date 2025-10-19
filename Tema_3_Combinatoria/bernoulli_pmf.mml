@@ -1,0 +1,36 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de masa de probabilidad de Bernoulli: 1 menos p si x igual 0, p si x igual 1">
+    <mi>P</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mrow>
+        <mo>{</mo>
+        <mtable>
+            <mtr>
+                <mtd>
+                    <mn>1</mn>
+                    <mo>-</mo>
+                    <mi>p</mi>
+                </mtd>
+                <mtd>
+                    <mtext>si </mtext>
+                    <mi>x</mi>
+                    <mo>=</mo>
+                    <mn>0</mn>
+                </mtd>
+            </mtr>
+            <mtr>
+                <mtd>
+                    <mi>p</mi>
+                </mtd>
+                <mtd>
+                    <mtext>si </mtext>
+                    <mi>x</mi>
+                    <mo>=</mo>
+                    <mn>1</mn>
+                </mtd>
+            </mtr>
+        </mtable>
+    </mrow>
+</math>

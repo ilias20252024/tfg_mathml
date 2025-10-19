@@ -1,0 +1,47 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="C subíndice r de n coma k igual paréntesis k más n menos 1 elige k paréntesis igual k más n menos 1 factorial dividido por k factorial por n menos 1 factorial">
+    <msub>
+        <mi>C</mi>
+        <mi>r</mi>
+    </msub>
+    <mo>(</mo>
+    <mi>n</mi>
+    <mo>,</mo>
+    <mi>k</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mo>(</mo>
+    <mfrac linethickness="0">
+        <mrow>
+            <mi>k</mi>
+            <mo>+</mo>
+            <mi>n</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+        </mrow>
+        <mi>k</mi>
+    </mfrac>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <mrow>
+            <mo>(</mo>
+            <mi>k</mi>
+            <mo>+</mo>
+            <mi>n</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+            <mo>)</mo>
+            <mo>!</mo>
+        </mrow>
+        <mrow>
+            <mi>k</mi>
+            <mo>!</mo>
+            <mo>(</mo>
+            <mi>n</mi>
+            <mo>-</mo>
+            <mn>1</mn>
+            <mo>)</mo>
+            <mo>!</mo>
+        </mrow>
+    </mfrac>
+</math>

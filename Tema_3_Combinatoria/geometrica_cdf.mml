@@ -1,0 +1,19 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="función de distribución acumulada geométrica: 1 menos 1 menos p elevado a x">
+    <mi>F</mi>
+    <mo>(</mo>
+    <mi>x</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mn>1</mn>
+    <mo>-</mo>
+    <msup>
+        <mrow>
+            <mo>(</mo>
+            <mn>1</mn>
+            <mo>-</mo>
+            <mi>p</mi>
+            <mo>)</mo>
+        </mrow>
+        <mi>x</mi>
+    </msup>
+</math>

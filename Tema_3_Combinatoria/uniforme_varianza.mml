@@ -1,0 +1,20 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="varianza de uniforme igual b menos a al cuadrado dividido por 12">
+    <mi>Var</mi>
+    <mo>(</mo>
+    <mi>X</mi>
+    <mo>)</mo>
+    <mo>=</mo>
+    <mfrac>
+        <msup>
+            <mrow>
+                <mo>(</mo>
+                <mi>b</mi>
+                <mo>-</mo>
+                <mi>a</mi>
+                <mo>)</mo>
+            </mrow>
+            <mn>2</mn>
+        </msup>
+        <mn>12</mn>
+    </mfrac>
+</math>

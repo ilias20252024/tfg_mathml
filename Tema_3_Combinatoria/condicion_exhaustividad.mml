@@ -1,0 +1,21 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" role="math" aria-label="y si suma de j igual 1 a k de P de B subíndice j igual 1">
+    <mtext>y si </mtext>
+    <munderover>
+        <mo>∑</mo>
+        <mrow>
+            <mi>j</mi>
+            <mo>=</mo>
+            <mn>1</mn>
+        </mrow>
+        <mi>k</mi>
+    </munderover>
+    <mi>P</mi>
+    <mo>{</mo>
+    <msub>
+        <mi>B</mi>
+        <mi>j</mi>
+    </msub>
+    <mo>}</mo>
+    <mo>=</mo>
+    <mn>1</mn>
+</math>
